@@ -30,3 +30,9 @@ Mein Ordner zum Drumpad.<br>
 Ich habe versucht mit dem Bot den Sound auszulösen, aber irgendwie wollte mir das nicht gelingen. <br>
 Als Beweis, das der Bot aber reagiert, habe ich ein Video in dem Ordner abgelegt.<br>
 [Video + Foto.zip](https://github.com/user-attachments/files/35239706/Video.%2B.Foto.zip) <br>
+
+<br>
+<br>
+Meine Abgabe zu Light Control. <br>
+[Light Control.zip](https://github.com/user-attachments/files/35576222/Light.Control.zip)
+<br>
